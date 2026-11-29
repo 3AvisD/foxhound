@@ -364,9 +364,9 @@ linked, and requests for them are closed without an answer.
 - An NVIDIA GeForce RTX GPU with a recent driver for DLSS (RTX 40 or later for Frame Generation, with
   hardware-accelerated GPU scheduling on). Any Direct3D 12 GPU with shader model 6.6 and mesh shaders runs the
   layer without DLSS.
-- **Your own dump** of the title's Xbox Series build v1.0.2.1 (the folder with `game_scarlett_master.exe`).
-  Other builds may start, but the image patches (1440p output, FidelityFX path, frame rate) check every byte
-  they change and leave a differing build alone.
+- **Your own copy** of the title's Xbox Series build v1.0.2.1 (the folder with `game_scarlett_master.exe`),
+  obtained lawfully for your own use. Other builds may start, but the image patches (1440p output, FidelityFX
+  path, frame rate) check every byte they change and leave a differing build alone.
 - [Rust](https://rustup.rs) (the toolchain is pinned in `rust-toolchain.toml`; rustup fetches it), and the
   **Visual Studio Build Tools** with "Desktop development with C++" (MSVC and a Windows SDK).
 - For DLSS: NVIDIA's **Streamline SDK** (below). You download it yourself; nothing of NVIDIA's is in this
@@ -386,11 +386,11 @@ The diagnostics build (frame timelines, captures, GPU timing) is optional:
 ## Set up
 
 1. **Point it at your copy.** Copy `victory.example.toml` to `victory.toml` (git-ignored) and set `game_dir` to
-   your dump's folder. Keep your files **outside** this repository; the tools refuse otherwise.
+   your copy's folder. Keep your files **outside** this repository; the tools refuse otherwise.
 
    ```toml
    [paths]
-   game_dir = 'D:\Games\MyDump'
+   game_dir = 'D:\Games\MyCopy'
    ```
 
 2. **DLSS (optional, recommended on RTX).** Download the Streamline SDK release from
@@ -415,7 +415,7 @@ saved settings; `--game <folder>` sets the game folder. The script below does th
 development:
 
 ```powershell
-.\scripts\play-foxhound.ps1 -Exe 'D:\Games\MyDump\game_scarlett_master.exe'
+.\scripts\play-foxhound.ps1 -Exe 'D:\Games\MyCopy\game_scarlett_master.exe'
 ```
 
 | Option | What |
@@ -508,12 +508,14 @@ Every `VICTORY_...` switch is described in a comment where the code reads it. Th
 - [docs/fork-ray-tracing.md](docs/fork-ray-tracing.md): the title's ray tracing and the light estimate.
 - [docs/replay.md](docs/replay.md): recording a frame and replaying it.
 - [docs/asset-policy.md](docs/asset-policy.md): what may and may not be in this repository.
+- [docs/COMPLIANCE.md](docs/COMPLIANCE.md): scope, distribution and acceptable-use rules.
+- [docs/INTEROPERABILITY.md](docs/INTEROPERABILITY.md): how the layer stays within interoperability practices.
 
 ## Contributing
 
-Issues and pull requests are welcome. Never attach or commit anything from the game: files, dumps, shader dumps
-or extracted data. Describe faults technically. `cargo xtask policy` (also the pre-commit hook in `.githooks/`)
-checks the asset policy.
+Issues and pull requests are welcome. Read [docs/COMPLIANCE.md](docs/COMPLIANCE.md) before contributing. Never
+attach or commit anything from the game: files, dumps, shader dumps or extracted data. Describe faults
+technically. `cargo xtask policy` (also the pre-commit hook in `.githooks/`) checks the asset policy.
 
 ## Credits
 
