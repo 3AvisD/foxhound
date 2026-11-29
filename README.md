@@ -9,7 +9,25 @@ stalls at scene cuts.
 > title. foxhound is not affiliated with or endorsed by the title's developer or publisher, nor by NVIDIA.
 > See [docs/asset-policy.md](docs/asset-policy.md).
 
+> **Usage & Legitimate Software Notice:** By following the build and execution steps below, you acknowledge
+> that this compatibility layer is intended solely for use with lawfully obtained, user-supplied software that
+> you own and are authorized to run. This project does not provide, facilitate, or endorse the use of
+> unauthorized copies or proprietary third-party assets.
+>
+> This project is not affiliated with, endorsed by, or sponsored by the title's developer or publisher,
+> Microsoft/Xbox, NVIDIA, or AMD. It contains no game files, code, or assets. The software is provided "as is",
+> without warranty of any kind. This is not legal advice. See [docs/asset-policy.md](docs/asset-policy.md).
+>
+> **Third-Party Repacks and Unofficial Distributions:** This project has no affiliation, partnership, or
+> association with third-party groups or individuals that bundle, repackage, or distribute compiled builds of
+> this software alongside copyrighted game files, dumps, or unauthorized installers. Official releases consist
+> solely of source code and standalone tooling distributed through this repository; any pre-packaged bundles
+> distributed elsewhere are unauthorized third-party derivatives outside the project's control and scope.
+
 ## Quick start: the ready-made program
+
+> 🟥 **Legally obtained software only.** *(EL usuario se compromete a ejecutar solo código conseguido de forma
+> legítima.)* See the Usage & Legitimate Software Notice above.
 
 No tools, no build, no AI assistant. You need your own copy of the title and about 10 minutes.
 
